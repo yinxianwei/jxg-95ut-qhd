@@ -1,0 +1,37 @@
+{
+  "stock": {
+    "parent": null,
+    "changes": 0,
+    "sha256": "4a706b9aaa51a93d264ce934e3c3aab8d2f36aa2824ac27ad48ac9adbd59cdd1"
+  },
+  "E02": {
+    "parent": "stock",
+    "changes": 22,
+    "sha256": "7e8ee2234a833e56ec8e485153967f685df13e861222b36359786f9ddea3d5a2"
+  },
+  "E03A": {
+    "parent": "E02",
+    "changes": 81,
+    "sha256": "f2767e64faa5ff8588b9e0d7253f16f76984e607c898f9c0597ff7e52a724bd5"
+  },
+  "E03B": {
+    "parent": "E03A",
+    "changes": 640,
+    "sha256": "52b080196aa2e8aa0d081468b229572debf66b791de0e092559827658b617265"
+  },
+  "E03C": {
+    "parent": "E03B",
+    "changes": 263,
+    "sha256": "2dd1e82a380dd71d13d65850f9b5fa3d58da63af54095b3311f1083b3a1b198c"
+  },
+  "E04B": {
+    "parent": "E03B",
+    "changes": 12,
+    "sha256": "f8a822ce4c07b5a1361dd00b32136454ce6cbaab460f5a3cad1ac1b0d76c5e78"
+  },
+  "E04C": {
+    "parent": "E04B",
+    "changes": 3,
+    "sha256": "1f7fb8f510b7328ba59f2574223ab15fbf842ce9795c837923e630b0b0f6485d"
+  }
+}

@@ -1,0 +1,13 @@
+*.bin
+*.rom
+*.hex
+*.zip
+*.jpg
+*.pdf
+*.log
+private/
+build/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

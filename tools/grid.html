@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><title>2560 × 1440 裁切检测</title><style>body{margin:0;background:#101d2b;color:white;font:20px Microsoft YaHei}canvas{display:block;width:100vw;height:100vh}button{position:fixed;left:4%;top:15%;padding:20px;background:#ffdf76;font:inherit;border:0}body:fullscreen button{display:none}</style><canvas width="2560" height="1440"></canvas><button onclick="document.body.requestFullscreen()">点击全屏测量 · Esc 退出</button><script>
+const c=document.querySelector('canvas').getContext('2d');
+c.fillStyle='#101d2b';c.fillRect(0,0,2560,1440);
+for(let x=0;x<2560;x+=64)for(let y=0;y<1440;y+=64){c.strokeStyle='#334659';c.strokeRect(x,y,64,64)}
+c.font='bold 24px Arial';for(let x=0;x<2560;x+=256)for(let y=0;y<1440;y+=256){c.strokeStyle='#95cbdf';c.lineWidth=2;c.strokeRect(x,y,256,256);c.fillStyle='white';c.fillText(x+', '+y,x+12,y+64)}
+for(let [x,y,k,label] of [[1280,720,'#ff7886','50%'],[1707,960,'#ffdc60','2/3']]){c.strokeStyle=c.fillStyle=k;c.lineWidth=5;c.strokeRect(2,2,x-5,y-5);c.fillText(label+'  '+x+' x '+y,50,y-18);c.fillText(label,x-68,98)}
+c.strokeStyle='#6bffbc';c.lineWidth=8;c.strokeRect(4,4,2552,1432);c.fillStyle='#6bffbc';for(let [s,x,y] of [['1 TL',16,32],['2 TR',2460,32],['3 BL',16,1420],['4 BR',2460,1420]])c.fillText(s,x,y);
+</script>
